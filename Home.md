@@ -8,3 +8,4 @@ Huidige functionaliteit:
 Toekomstige functionaliteit:
 * reserveren van veld voor beach vollebal
 * programma zaaldienst (scheidsrechter / teller)
+* ondersteuning pushberichten
